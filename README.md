@@ -7,9 +7,8 @@
 
 <p align="center">
   <a href="https://zeroweight.ai">
-    <img src="https://img.shields.io/badge/▶%20Watch%20Tutorial-YouTube-red?style=for-the-badge&logo=youtube" />
+      <img src="https://img.shields.io/badge/ZeroWeight-AI-orange?style=for-the-badge" />
   </a>
-  <img src="https://img.shields.io/badge/ZeroWeight-AI-orange?style=for-the-badge" />
   <img src="https://img.shields.io/badge/React-19-blue?style=for-the-badge&logo=react" />
   <img src="https://img.shields.io/badge/Vite-Fast-purple?style=for-the-badge&logo=vite" />
   <img src="https://img.shields.io/badge/LiveKit-Realtime-green?style=for-the-badge" />
