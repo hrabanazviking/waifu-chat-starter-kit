@@ -1,5 +1,7 @@
 # Waifu Chat Starter Kit
 
+Tutorial Video: [Create Your Own AI Waifu in 5 Minutes | ZeroWeight AI](https://youtu.be/oA0VJg1MK1w)
+
 A React + Vite starter for building an anime-style AI avatar chat experience with the ZeroWeight avatar SDK and LiveKit.
 
 This repo ships with two example experiences:
@@ -57,7 +59,7 @@ apiKey="your-api-key"
 npm run dev
 ```
 
-4. Open the local URL printed by Vite, usually `http://localhost:5173`.
+4. Open the local URL printed by Vite, usually `http://localhost:3000`.
 
 ## How it works
 
