@@ -1,0 +1,165 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@1,800&family=Inter:wght@400;500;600&display=swap');
+
+:root {
+  --cyan: #00F2FF;
+  --cyan-bright: #70FFFF;
+  --cyan-glow: rgba(0, 242, 255, 0.4);
+  --navy-deep: #050a1f;
+  --navy-darker: #020512;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--navy-deep);
+  color: white;
+  overflow: hidden;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+/* Anime Background Pattern */
+body::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: 
+    linear-gradient(rgba(0, 242, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 242, 255, 0.03) 1px, transparent 1px);
+  background-size: 50px 50px;
+  z-index: -1;
+}
+
+body::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, transparent 0%, var(--navy-darker) 100%);
+  z-index: -1;
+}
+
+.anime-diag-lines {
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    -45deg,
+    transparent,
+    transparent 10px,
+    rgba(0, 242, 255, 0.02) 10px,
+    rgba(0, 242, 255, 0.02) 11px
+  );
+  z-index: -1;
+  pointer-events: none;
+}
+
+.waifu-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3rem;
+  z-index: 10;
+  position: relative;
+}
+
+.waifu-header {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  font-style: italic;
+  font-size: 5rem;
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
+  background: linear-gradient(to bottom, var(--cyan-bright), var(--cyan));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 0 15px rgba(255, 255, 255, 0.5));
+  position: relative;
+  text-align: center;
+}
+
+.waifu-header::after {
+  content: 'WAIFU AI CHAT';
+  position: absolute;
+  top: 0; left: 0;
+  z-index: -1;
+  filter: blur(20px);
+  opacity: 0.5;
+}
+
+/* Corner Brackets */
+.summon-area {
+  position: relative;
+  padding: 20px;
+}
+
+.bracket {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  border: 2px solid var(--cyan);
+  box-shadow: 0 0 15px var(--cyan-glow);
+  pointer-events: none;
+}
+
+.top-left { top: 0; left: 0; border-right: none; border-bottom: none; }
+.top-right { top: 0; right: 0; border-left: none; border-bottom: none; }
+.bottom-left { bottom: 0; left: 0; border-right: none; border-top: none; }
+.bottom-right { bottom: 0; right: 0; border-left: none; border-top: none; }
+
+/* HUD Elements */
+.hud-element {
+  position: absolute;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.65rem;
+  font-weight: 800;
+  color: var(--cyan);
+  background: rgba(0, 242, 255, 0.1);
+  padding: 2px 8px;
+  border-radius: 2px;
+  letter-spacing: 0.1em;
+  text-shadow: 0 0 5px var(--cyan-glow);
+  z-index: 25;
+  pointer-events: none;
+}
+
+.status-text { top: -10px; left: 50%; transform: translateX(-50%); border: 1px solid var(--cyan); }
+.version-text { bottom: 5px; right: 2rem; opacity: 0.6; }
+.location-text { bottom: 5px; left: 2rem; opacity: 0.6; }
+
+/* Targeting scanline effect */
+.scanline {
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 2px;
+  background: var(--cyan);
+  box-shadow: 0 0 10px var(--cyan);
+  opacity: 0.3;
+  animation: scan 4s linear infinite;
+  z-index: 20;
+  pointer-events: none;
+}
+
+@keyframes scan {
+  0% { top: 0; }
+  100% { top: 100%; }
+}
+
+/* LiveKit Component Adjustments */
+.lk-avatar-session {
+  border: 1px solid rgba(0, 242, 255, 0.2) !important;
+  border-radius: 0.5rem !important;
+  box-shadow: 0 0 30px rgba(0, 242, 255, 0.1) !important;
+  background: rgba(5, 10, 31, 0.8) !important;
+  backdrop-filter: blur(10px) !important;
+}
+
+@media (max-width: 768px) {
+  .waifu-header { font-size: 3rem; }
+}
