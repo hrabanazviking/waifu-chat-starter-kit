@@ -1,4 +1,6 @@
 # Waifu Chat Starter Kit
+<img src="./public/github_thumnbail.png" />
+
 <p align="center">
   <a href="https://youtu.be/oA0VJg1MK1w">
     <img src="https://img.shields.io/badge/▶%20Watch%20Tutorial-YouTube-red?style=for-the-badge&logo=youtube" />
